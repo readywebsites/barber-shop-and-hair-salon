@@ -1,0 +1,173 @@
+<manifest alg="2" build="2015.1.2.344" opt="true" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive" exportTarget="other" domain="www.com" resolutions="1x" timestamp="1459436890996">
+  <folder name="css">
+    <file name="site_global.css" crc="4036940644"/>
+    <file name="master_a-master.css" crc="391507616" ref="sample-blog-page:services:contact:about:blog:index:gallery"/>
+    <file name="nomq_preview_master_a-master.css" crc="3875405043" ref="sample-blog-page:services:contact:about:blog:index:gallery"/>
+    <file name="sample-blog-page.css" crc="364913944" ref="sample-blog-page"/>
+    <file name="nomq_sample-blog-page.css" crc="290389621" ref="sample-blog-page"/>
+    <file name="iefonts_sample-blog-page.css" crc="321525473" ref="sample-blog-page"/>
+    <file name="services.css" crc="3806120291" ref="services"/>
+    <file name="nomq_services.css" crc="4173711956" ref="services"/>
+    <file name="iefonts_services.css" crc="321525473" ref="services"/>
+    <file name="contact.css" crc="3826405816" ref="contact"/>
+    <file name="nomq_contact.css" crc="4278438752" ref="contact"/>
+    <file name="iefonts_contact.css" crc="321525473" ref="contact"/>
+    <file name="about.css" crc="78415109" ref="about"/>
+    <file name="nomq_about.css" crc="3789617898" ref="about"/>
+    <file name="iefonts_about.css" crc="321525473" ref="about"/>
+    <file name="blog.css" crc="324415429" ref="blog"/>
+    <file name="nomq_blog.css" crc="3850698809" ref="blog"/>
+    <file name="iefonts_blog.css" crc="321525473" ref="blog"/>
+    <file name="index.css" crc="506323393" ref="index"/>
+    <file name="nomq_index.css" crc="3884011284" ref="index"/>
+    <file name="iefonts_index.css" crc="321525473" ref="index"/>
+    <file name="gallery.css" crc="7775843" ref="gallery"/>
+    <file name="nomq_gallery.css" crc="4238417717" ref="gallery"/>
+    <file name="iefonts_gallery.css" crc="321525473" ref="gallery"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="207176553" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="museutils.js" crc="3790713428" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="whatinput.js" crc="84559013" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="pie.js" crc="3827607177" ref="index:about:services"/>
+    <file name="jquery.watch.js" crc="4244854265" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="jquery.musemenu.js" crc="238543590" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="jquery.musepolyfill.bgsize.js" crc="3918880840" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="webpro.js" crc="329496574" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="musewpslideshow.js" crc="394033048" ref="index:about"/>
+    <file name="jquery.museoverlay.js" crc="4265131668" ref="index:about"/>
+    <file name="touchswipe.js" crc="497316881" ref="index:about"/>
+    <file name="musewpdisclosure.js" crc="4234230767" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="html5shiv.js" crc="4241844378" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="jquery.museresponsive.js" crc="3895133147" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="form_check.php" crc="3805695515" ref="contact"/>
+    <file name="form_throttle.php" crc="3802629389" ref="contact"/>
+    <file name="form_process.php" crc="54267062" ref="contact"/>
+    <file name="form-u28977.php" crc="116513528" ref="contact"/>
+  </folder>
+  <folder name="images">
+    <file name="blank.gif" crc="4208392903" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="logo01.png" crc="175273604" seo="true" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="header- phone1.png" crc="3802351569" seo="true" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="header-email1.png" crc="92412330" seo="true" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="header-clock1.png" crc="126366896" seo="true" ref="index:about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="border.png" crc="4223356376" ref="index"/>
+    <file name="underline-u141-r-fr.png" crc="4098070048" ref="index"/>
+    <file name="hero image1.jpg" crc="4187316792" ref="index"/>
+    <file name="line.png" crc="4220504954" seo="true" ref="index:about:services:gallery:blog:contact"/>
+    <file name="welcome1.png" crc="3848387664" seo="true" ref="index"/>
+    <file name="background1.jpg" crc="4142957469" ref="index:about"/>
+    <file name="hair01.png" crc="124316949" ref="index"/>
+    <file name="price.png" crc="4173854456" seo="true" ref="index:services"/>
+    <file name="what we do 1.jpg" crc="4253493892" ref="index"/>
+    <file name="beard01.png" crc="4097658888" ref="index"/>
+    <file name="what we do 2.jpg" crc="4130971655" ref="index"/>
+    <file name="what we do 3.jpg" crc="3969820690" ref="index"/>
+    <file name="razor01.png" crc="3932270278" ref="index"/>
+    <file name="client.png" crc="4159873953" seo="true" ref="index:about"/>
+    <file name="reward.png" crc="245919729" seo="true" ref="index:about"/>
+    <file name="experience.png" crc="174259124" seo="true" ref="index:about"/>
+    <file name="haircut.png" crc="3999070396" seo="true" ref="index:about"/>
+    <file name="gallery1.jpg" crc="251955527" seo="true" ref="index"/>
+    <file name="gallery2.jpg" crc="3817992113" seo="true" ref="index"/>
+    <file name="gallery3.jpg" crc="3931225772" seo="true" ref="index"/>
+    <file name="gallery4.jpg" crc="491778969" seo="true" ref="index"/>
+    <file name="triangle.png" crc="3946951998" seo="true" ref="index:services"/>
+    <file name="triangle black.png" crc="424024663" seo="true" ref="index:services"/>
+    <file name="customer1.jpg" crc="4208844897" ref="index:about"/>
+    <file name="customer2.jpg" crc="3807825553" ref="index:about"/>
+    <file name="background3.jpg" crc="4267757061" ref="index"/>
+    <file name="phone1.png" crc="201967971" seo="true" ref="index"/>
+    <file name="news02.jpg" crc="83428318" seo="true" ref="index:blog"/>
+    <file name="news01.jpg" crc="4114681113" seo="true" ref="index:blog"/>
+    <file name="news03.jpg" crc="3784171152" seo="true" ref="index:blog"/>
+    <file name="01.png" crc="3869594565" seo="true" ref="index"/>
+    <file name="logo1.png" crc="3865646612" seo="true" ref="index:about"/>
+    <file name="logo2.png" crc="3798178905" seo="true" ref="index:about"/>
+    <file name="logo3.png" crc="3805957416" seo="true" ref="index:about"/>
+    <file name="logo4.png" crc="240952767" seo="true" ref="index:about"/>
+    <file name="logo5.png" crc="3978922878" seo="true" ref="index:about"/>
+    <file name="menu bar.png" crc="362002984" ref="index"/>
+    <file name="close.png" crc="4166475451" ref="index"/>
+    <file name="welcome1743x272.png" crc="4214569948" seo="true" ref="index"/>
+    <file name="welcome1464x170.png" crc="3913075432" seo="true" ref="index"/>
+    <file name="what we do 1-u918-fr.jpg" crc="429528732" ref="index"/>
+    <file name="what we do 2-u919-fr.jpg" crc="429528732" ref="index"/>
+    <file name="what we do 3-u920-fr.jpg" crc="429528732" ref="index"/>
+    <file name="gallery1295x329.jpg" crc="527624230" seo="true" ref="index"/>
+    <file name="gallery2293x155.jpg" crc="322594075" seo="true" ref="index"/>
+    <file name="gallery3139x155.jpg" crc="3941002059" seo="true" ref="index"/>
+    <file name="gallery4139x155.jpg" crc="3941002059" seo="true" ref="index"/>
+    <file name="news01272x195.jpg" crc="96992773" seo="true" ref="index"/>
+    <file name="news02272x195.jpg" crc="96992773" seo="true" ref="index"/>
+    <file name="news03274x197.jpg" crc="3761692807" seo="true" ref="index"/>
+    <file name="header image.jpg" crc="362943336" ref="about:services:gallery:blog:contact:sample-blog-page"/>
+    <file name="about1.jpg" crc="243163342" seo="true" ref="about"/>
+    <file name="about2.jpg" crc="365874095" seo="true" ref="about"/>
+    <file name="about3.jpg" crc="247488775" seo="true" ref="about"/>
+    <file name="barber 1.jpg" crc="3908506722" ref="about"/>
+    <file name="social-facebook.png" crc="4034442025" seo="true" ref="about"/>
+    <file name="social-googleplus.png" crc="352412778" seo="true" ref="about"/>
+    <file name="social-instagram.png" crc="92276276" seo="true" ref="about"/>
+    <file name="social-twitter.png" crc="8049622" seo="true" ref="about"/>
+    <file name="barber 2.jpg" crc="124358264" ref="about"/>
+    <file name="barber 3.jpg" crc="4005550494" ref="about"/>
+    <file name="barber 4.jpg" crc="219589791" ref="about"/>
+    <file name="services1.jpg" crc="3789059813" ref="services"/>
+    <file name="services2.jpg" crc="391556912" ref="services"/>
+    <file name="services3.jpg" crc="3947945952" ref="services"/>
+    <file name="services4.jpg" crc="4222673854" ref="services"/>
+    <file name="services5.jpg" crc="226871522" ref="services"/>
+    <file name="services6.jpg" crc="4205036580" ref="services"/>
+    <file name="services1-u23702-fr.jpg" crc="3934637653" ref="services"/>
+    <file name="services2-u24455-fr.jpg" crc="3934637653" ref="services"/>
+    <file name="services3-u24715-fr.jpg" crc="3934637653" ref="services"/>
+    <file name="services4-u24716-fr.jpg" crc="3934637653" ref="services"/>
+    <file name="services5-u24846-fr.jpg" crc="3934637653" ref="services"/>
+    <file name="services6-u24847-fr.jpg" crc="3934637653" ref="services"/>
+    <file name="barber gallery 1.jpg" crc="367609134" seo="true" ref="gallery"/>
+    <file name="barber gallery 2.jpg" crc="3814470092" seo="true" ref="gallery"/>
+    <file name="barber gallery 3.jpg" crc="281724351" seo="true" ref="gallery"/>
+    <file name="barber gallery 4.jpg" crc="346435937" seo="true" ref="gallery"/>
+    <file name="barber gallery 5.jpg" crc="4134666046" seo="true" ref="gallery"/>
+    <file name="barber gallery 6.jpg" crc="211161503" seo="true" ref="gallery"/>
+    <file name="news05.jpg" crc="161530114" seo="true" ref="blog"/>
+    <file name="news04.jpg" crc="184118692" seo="true" ref="blog"/>
+    <file name="news06.jpg" crc="4033431886" seo="true" ref="blog"/>
+    <file name="news04272x195.jpg" crc="96992773" seo="true" ref="blog"/>
+    <file name="news05272x195.jpg" crc="96992773" seo="true" ref="blog"/>
+    <file name="news06274x197.jpg" crc="3761692807" seo="true" ref="blog"/>
+    <file name="u28982-17.png" crc="4016654365" ref="contact"/>
+    <file name="u28982-17-r.png" crc="451847654" ref="contact"/>
+    <file name="u28982-17-m.png" crc="451847654" ref="contact"/>
+    <file name="u28982-17-fs.png" crc="4016654365" ref="contact"/>
+    <file name="02.png" crc="511502327" seo="true" ref="contact"/>
+    <file name="u28982-172.png" crc="4016654365" ref="contact"/>
+    <file name="u28982-17-r2.png" crc="451847654" ref="contact"/>
+    <file name="u28982-17-m2.png" crc="451847654" ref="contact"/>
+    <file name="u28982-17-fs2.png" crc="4016654365" ref="contact"/>
+    <file name="02300x280.png" crc="240310758" seo="true" ref="contact"/>
+    <file name="u28982-173.png" crc="4016654365" ref="contact"/>
+    <file name="u28982-17-r3.png" crc="451847654" ref="contact"/>
+    <file name="u28982-17-m3.png" crc="451847654" ref="contact"/>
+    <file name="u28982-17-fs3.png" crc="4016654365" ref="contact"/>
+    <file name="02270x252.png" crc="3865826932" seo="true" ref="contact"/>
+    <file name="u28982-174.png" crc="4016654365" ref="contact"/>
+    <file name="u28982-17-r4.png" crc="451847654" ref="contact"/>
+    <file name="u28982-17-m4.png" crc="451847654" ref="contact"/>
+    <file name="u28982-17-fs4.png" crc="4016654365" ref="contact"/>
+    <file name="02230x215.png" crc="28602941" seo="true" ref="contact"/>
+    <file name="popular post 1.jpg" crc="67784996" seo="true" ref="sample-blog-page"/>
+    <file name="popular post 2.jpg" crc="4160539675" seo="true" ref="sample-blog-page"/>
+    <file name="popular post 3.jpg" crc="3990320872" seo="true" ref="sample-blog-page"/>
+    <file name="sample news.jpg" crc="4293032168" seo="true" ref="sample-blog-page"/>
+    <file name="sample news393x207.jpg" crc="373290269" seo="true" ref="sample-blog-page"/>
+  </folder>
+  <file name="index.html" crc="4014540423" seo="true" mt="1459436602904" redirect="true"/>
+  <file name="about.html" crc="200864834" seo="true" mt="1459432218908" redirect="true"/>
+  <file name="services.html" crc="342386623" seo="true" mt="1459432218918" redirect="true"/>
+  <file name="gallery.html" crc="4133053623" seo="true" mt="1459432218897" redirect="true"/>
+  <file name="blog.html" crc="4141331531" seo="true" mt="1459432875026" redirect="true"/>
+  <file name="contact.html" crc="432031738" seo="true" mt="1459432218888" redirect="true"/>
+  <file name="sample-blog-page.html" crc="84738674" seo="true" mt="1459432980158" redirect="true"/>
+</manifest>
